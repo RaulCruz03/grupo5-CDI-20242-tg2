@@ -40,7 +40,7 @@ Utilize os arquivos em views/ para testar as funcionalidades do banco de dados e
 Explorando o Diagrama EER
 Abra o arquivo na pasta docs/ para visualizar o modelo EER, que serve como base para o design do banco de dados.
 
-**Tecnologias Utilizadas** 🛠️
+**Tecnologias Utilizadas** 
 
 Banco de Dados: MySQL/PostgreSQL
 

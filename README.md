@@ -1,7 +1,7 @@
 # grupo5-CDI-20242-tg2
-##
-**Sistema de Gerenciamento de Banco de Dados para Restaurante** 🍽️
-##
+
+## **Sistema de Gerenciamento de Banco de Dados para Restaurante** 
+
 
 Bem-vindo ao repositório do nosso Sistema de Gerenciamento de Banco de Dados (SGBD) desenvolvido para atender as necessidades de um restaurante. Este projeto tem como objetivo fornecer uma solução robusta e intuitiva para o gerenciamento de dados do restaurante, desde o cadastro de clientes e pedidos até a organização de produtos, cardápios e funcionários.
 
